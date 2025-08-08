@@ -39,9 +39,9 @@ document.getElementById('cancelCrop').addEventListener('click', () => {
 });
 document.getElementById('confirmCrop').addEventListener('click', () => {
   const canvas = cropper.getCroppedCanvas({
-    width: 100,
-    height:100
+    width: 500,
+    height:500
   });
-  previewImage.src = canvas.toDataURL('image/png');
+  previewImage.src = canvas.toDataURL('image/png', 1.0);
   cropModal.style.display = 'none';
 });
