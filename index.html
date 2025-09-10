@@ -1,15 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./asset/style.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css" rel="stylesheet" />
     <title>Thư mời Đại Hội</title>
 </head>
 
 <body>
-    
+
     <div class="background">
         <div class="grid wide">
             <div class="row">
@@ -20,7 +21,7 @@
                         </div>
                         <div class="item-avatar">
                             <div class="avatar-wrapper">
-                                <img src="./asset/img/image.png" alt="Avatar">
+                                <img src="./asset/img/avatar.png" alt="Avatar">
                                 <input type="file" id="fileInput" accept="image/*">
                                 <img id="previewImage" class="previewImage">
                             </div>
@@ -42,31 +43,49 @@
         </div>
     </div>
 
-<div id="cropModal" class="crop-modal">
-    <div class="crop-modal-content">
-        <h3>Chỉnh sửa ảnh đại diện</h3>
+    <div id="cropModal" class="crop-modal">
+        <div class="crop-modal-content">
+            <h3>Chỉnh sửa ảnh đại diện</h3>
 
-        <div class="crop-image-wrapper">
-            <img id="cropImage" class="crop-image">
-        </div>
+            <div class="crop-image-wrapper">
+                <img id="cropImage" class="crop-image">
+            </div>
 
-        <div class="crop-controls">
-            Zoom: <input type="range" id="zoomSlider" min="0.1" max="3" step="0.1" value="1">
-            <br>
-            Xoay: <input type="range" id="rotateSlider" min="-180" max="180" step="1" value="0">
-            <br>
-            <button id="flipH">Lật ngang</button>
-            <button id="flipV">Lật dọc</button>
-        </div>
+            <div class="crop-controls">
+                Zoom: <input type="range" id="zoomSlider" min="0.1" max="3" step="0.1" value="1">
+                <br>
+                Xoay: <input type="range" id="rotateSlider" min="-180" max="180" step="1" value="0">
+                <br>
+                <button id="flipH">Lật ngang</button>
+                <button id="flipV">Lật dọc</button>
+            </div>
 
-        <div class="crop-actions">
-            <button id="cancelCrop">Hủy</button>
-            <button id="confirmCrop">Xác nhận</button>
+            <div class="crop-actions">
+                <button id="cancelCrop">Hủy</button>
+                <button id="confirmCrop">Xác nhận</button>
+            </div>
         </div>
     </div>
-</div>
+    <button>Xem truoc</button>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
-<script src="./script.js"></script>
+    <div class="demoModal">
+        <div class="demoModal-container">
+            <div class="demoModal-header">
+                Xem trước
+            </div>
+            <div class="demoModal-img">
+                <img src="data:image/jpeg;base64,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"
+                    alt="" class="demoModal-img">
+            </div>
+
+            <div class="demoModal-btn">
+                <button class="demoModal-btn__Cancel">Cancel</button>
+                <button class="demoModal-btn__Save">Save</button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+    <script src="./script.js"></script>
 </body>
+
 </html>

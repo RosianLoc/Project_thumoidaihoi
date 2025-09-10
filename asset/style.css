@@ -9,7 +9,7 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 100vh; 
+    min-height: 100vh;
     position: relative;
     width: 100%;
 }
@@ -22,13 +22,13 @@
 .grid.wide {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 15px; 
+    padding: 0 15px;
 }
 
 .row {
     display: flex;
-    flex-wrap: wrap; 
-    margin-left: -15px; 
+    flex-wrap: wrap;
+    margin-left: -15px;
     margin-right: -15px;
 }
 
@@ -67,17 +67,17 @@
 .item-input textarea {
     width: 100%;
     height: 300px;
-    margin-top: 30px; 
+    margin-top: 30px;
     border: 10px solid #f9fd00;
-    border-radius: 50px; 
-    font-size: 1.2rem; 
+    border-radius: 50px;
+    font-size: 1.2rem;
     font-family: Arial, Helvetica, sans-serif;
-    padding: 20px; 
-    
+    padding: 20px;
+
 }
 
 .item-logo img {
-    max-width: 100%; 
+    max-width: 100%;
     height: auto;
 }
 
@@ -89,7 +89,7 @@
 
 .avatar-wrapper {
     position: relative;
-    max-width: 100%; 
+    max-width: 100%;
     height: auto;
 }
 
@@ -106,7 +106,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    cursor: pointer;  
+    cursor: pointer;
 }
 
 .crop-modal {
@@ -147,13 +147,17 @@
     margin-top: 10px;
     text-align: right;
 }
-.previewImage{
-    width:100px;
-    border:1px solid #ccc;
+
+.previewImage {
+    width: 100px;
+    border: 1px solid #ccc;
     position: absolute;
     top: 0;
     left: 0;
 }
+
+
+
 
 /* Máy tính bảng */
 @media (max-width: 1024px) {
@@ -172,24 +176,25 @@
         padding-right: 10px;
     }
 
-    .c-4, .c-8 {
-        flex: 0 0 100%; 
+    .c-4,
+    .c-8 {
+        flex: 0 0 100%;
         max-width: 100%;
     }
 
     .item-logo img {
-        max-width: 80%; 
+        max-width: 80%;
         margin: 0 auto;
     }
 
     .item-avatar img,
     .avatar-wrapper {
-        max-width: 80%; 
+        max-width: 80%;
         margin: 0 auto;
     }
 
     .item-input textarea {
-        height: 250px; 
+        height: 250px;
         border-radius: 40px;
         font-size: 1.1rem;
     }
@@ -221,23 +226,23 @@
     }
 
     .item-input textarea {
-        height: 200px; 
+        height: 200px;
         border-radius: 30px;
         font-size: 1rem;
-        border-width: 8px; 
+        border-width: 8px;
         margin-top: 20px;
     }
 
     .item-left,
     .item-right {
-        padding: 10px; 
+        padding: 10px;
     }
 }
 
 /* Điện thoại nhỏ  */
 @media (max-width: 480px) {
     .item-input textarea {
-        height: 150px; 
+        height: 150px;
         font-size: 0.9rem;
         border-radius: 20px;
         border-width: 6px;
@@ -250,7 +255,59 @@
     }
 
     .item-thongdiep img {
-        max-width: 90%; 
+        max-width: 90%;
         margin: 0 auto;
     }
+}
+
+/* demoModal */
+.demoModal {
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.4);
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+
+.open {
+    display: flex;
+}
+
+.demoModal-container {
+    background-color: #fff;
+    max-width: 900pxs;
+    width: 900px;
+    height: 410px;
+    display: flex;
+    flex-direction: column;
+}
+
+.demoModal-header {
+    background-color: #ccc;
+    height: 10%;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    font-weight: 500;
+}
+
+.demoModal-img {
+    height: 80%;
+}
+
+.demoModal-btn {
+    display: flex;
+    justify-content: flex-end;
+    align-content: flex-end;
+    gap: 10px;
+}
+
+.demoModal-btn__Cancel {}
+
+.demoModal-btn__Save {
+    margin-right: 20px;
 }
